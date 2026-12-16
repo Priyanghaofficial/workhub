@@ -1,0 +1,1496 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (WorkHub Sprint 1 Report)
+/Author (Priyangha G)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 10
+/Kids [ 4 0 R 10 0 R 16 0 R 19 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 5075
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.078431 .188235 .321569 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 48 793 Tm (WORKHUB / SPRINT 1) Tj T* ET
+.078431 .188235 .321569 rg
+BT /F2 27 Tf 32.4 TL ET
+BT 1 0 0 1 48 750 Tm (WorkHub Sprint 1 Report) Tj T* ET
+0 0 0 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 48 724 Tm (Database Design and Setup | Priyangha G) Tj T* ET
+.078431 .188235 .321569 RG
+n 48 705 m 547.2756 705 l S
+n 48 52 m 547.2756 52 l S
+.078431 .188235 .321569 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 48 34 Tm (Priyangha G  |  Ferrovia Industrial Group case study) Tj T* ET
+.078431 .188235 .321569 rg
+BT 1 0 0 1 529.7616 34 Tm (1 / 4) Tj T* ET
+.078431 .188235 .321569 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 48 677 Tm (What I worked on) Tj T* ET
+q
+1 0 0 1 48 613.14 cm
+q
+BT 1 0 0 1 0 35.86 Tm 15.62 TL /F1 11 Tf 0 0 0 rg (In Sprint 1, I designed and set up the MySQL database ) Tj /F2 11 Tf (WorkHubDB) Tj /F1 11 Tf ( for the Ferrovia Industrial Group) Tj T* (case study. I created six tables for employee and HR records, linked them using keys, and added) Tj T* (sample data to check the setup.) Tj T* ET
+Q
+Q
+.078431 .188235 .321569 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 48 579.14 Tm (Tables and keys) Tj T* ET
+q
+1 0 0 1 48 282.14 cm
+q
+.078431 .188235 .321569 rg
+n 0 280 499.2756 -30 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 10 258 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Table) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125 258 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Purpose) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320 258 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Primary and foreign keys) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 228 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Plant) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125 228 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Stores plant name and city.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320 228 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (PK plantid) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 198 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Department) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125 198 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Stores departments and their plants.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320 184 cm
+q
+BT 1 0 0 1 0 17.5 Tm 14 TL /F1 10.5 Tf 0 0 0 rg (PK departmentid) Tj  T* (FK plantid) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 154 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Employee) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125 140 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.5 Tm /F1 10.5 Tf 14 TL (Stores employee details, department,) Tj T* (and reporting manager.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320 140 cm
+q
+BT 1 0 0 1 0 17.5 Tm 14 TL /F1 10.5 Tf 0 0 0 rg (PK employeeid) Tj  T* (FK departmentid, managerid) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 110 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Leave Request) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125 110 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Stores leave type, dates, and status.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320 96 cm
+q
+BT 1 0 0 1 0 17.5 Tm 14 TL /F1 10.5 Tf 0 0 0 rg (PK leaveid) Tj  T* (FK employeeid) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Timesheet) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125 52 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.5 Tm /F1 10.5 Tf 14 TL (Stores work date, work hours, and) Tj T* (overtime.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320 52 cm
+q
+BT 1 0 0 1 0 17.5 Tm 14 TL /F1 10.5 Tf 0 0 0 rg (PK timesheetid) Tj  T* (FK employeeid) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.5 Tm /F1 10.5 Tf 14 TL (Performance) Tj T* (Review) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125 8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.5 Tm /F1 10.5 Tf 14 TL (Stores review date, rating, and) Tj T* (comments.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320 8 cm
+q
+BT 1 0 0 1 0 17.5 Tm 14 TL /F1 10.5 Tf 0 0 0 rg (PK reviewid) Tj  T* (FK employeeid, reviewerid) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.078431 .188235 .321569 RG
+.35 w
+n 0 220 m 499.2756 220 l S
+n 0 176 m 499.2756 176 l S
+n 0 132 m 499.2756 132 l S
+n 0 88 m 499.2756 88 l S
+n 0 44 m 499.2756 44 l S
+n 0 0 m 499.2756 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 48 254.94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.2 Tm /F1 10 Tf 14.2 TL (PK means primary key. FK means foreign key. Employee email has a unique key.) Tj T* ET
+Q
+Q
+.078431 .188235 .321569 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 48 224.94 Tm (How I linked the tables) Tj T* ET
+q
+1 0 0 1 48 129.84 cm
+q
+BT 1 0 0 1 0 67.1 Tm 15.62 TL /F1 11 Tf 0 0 0 rg (I linked each department to a plant and each employee to a department. One plant can have many) Tj T* (departments, and one department can have many employees. I used ) Tj /F2 11 Tf (employeeid) Tj /F1 11 Tf ( to connect each) Tj T* (leave request and timesheet to an employee. The ) Tj /F2 11 Tf (managerid) Tj /F1 11 Tf ( field points back to the Employee table) Tj T* (because a manager is also an employee. In Performance Review, ) Tj /F2 11 Tf (employeeid) Tj /F1 11 Tf ( identifies who was) Tj T* (reviewed and ) Tj /F2 11 Tf (reviewerid) Tj /F1 11 Tf ( identifies who gave the review.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+497.2756 23 65 22 re
+f*
+0.078431 0.188235 0.321569 rg
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 524.7576 34 Tm
+(1 \057 10) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/Contents 11 0 R
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Resources <<
+/Font <<
+/F1 12 0 R
+/F1-0 13 0 R
+/F1-1 14 0 R
+/F2 15 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+11 0 obj
+<<
+/Length 11436
+>>
+stream
+q
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+0 .415686 .403922 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 43 547.2756 Tm (SPRINT 1 / DATA MODEL) Tj T* ET
+.086275 .180392 .258824 rg
+BT /F2 26 Tf 31.2 TL ET
+BT 1 0 0 1 43 514.2756 Tm (WorkHub ER diagram) Tj T* ET
+.262745 .34902 .419608 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 44 490.2756 Tm (Six tables in WorkHubDB) Tj T* ET
+.780392 .831373 .870588 RG
+n 43 48 m 798.8898 48 l S
+.262745 .34902 .419608 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 43 31 Tm (WORKHUB  /  FERROVIA INDUSTRIAL GROUP) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 773.8898 31 Tm (01) Tj T* ET
+q
+1 0 0 1 96 91 cm
+0 .415686 .403922 RG
+1.1 w
+n 87 314 m 87 249 l
+S
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 95 298 Tm (1) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 95 257 Tm (0..*) Tj T* ET
+0 .415686 .403922 RG
+1.1 w
+n 175 215 m 233 215 l
+S
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 180 222 Tm (1) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 209 222 Tm (0..*) Tj T* ET
+0 .415686 .403922 RG
+1.1 w
+n 295 319 m 295 365 l 350 365 l 350 319 l
+S
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 266 332 Tm (0..1) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 356 332 Tm (0..*) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 305 372 Tm (manager) Tj T* ET
+0 .415686 .403922 RG
+1.1 w
+n 408 287 m 436 287 l 436 339 l 466 339 l
+S
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 412 294 Tm (1) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 441 346 Tm (0..*) Tj T* ET
+0 .415686 .403922 RG
+1.1 w
+n 408 235 m 451 235 l 451 199 l 466 199 l
+S
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 412 242 Tm (1) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 442 185 Tm (0..*) Tj T* ET
+0 .415686 .403922 RG
+1.1 w
+n 358 180 m 358 89 l 466 89 l
+S
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 365 166 Tm (1) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 442 96 Tm (0..*) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 381 96 Tm (subject) Tj T* ET
+0 .415686 .403922 RG
+1.1 w
+n 286 180 m 286 58 l 466 58 l
+S
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 272 166 Tm (1) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 442 65 Tm (0..*) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 380 65 Tm (reviewer) Tj T* ET
+1 1 1 rg
+.780392 .831373 .870588 RG
+n
+6 314 m
+169 314 l
+172.3168 314 175 316.6832 175 320 c
+175 381 l
+175 384.3168 172.3168 387 169 387 c
+6 387 l
+2.6832 387 0 384.3168 0 381 c
+0 320 l
+0 316.6832 2.6832 314 6 314 c
+h
+B*
+.92549 .956863 .964706 rg
+n
+6 362 m
+169 362 l
+171.764 362 174 364.236 174 367 c
+174 381 l
+174 383.764 171.764 386 169 386 c
+6 386 l
+3.236 386 1 383.764 1 381 c
+1 367 l
+1 364.236 3.236 362 6 362 c
+h
+f*
+.086275 .180392 .258824 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 10 370 Tm (Plant) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 11 347 Tm (PK) Tj T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 37 347 Tm (plantid) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 11 334 Tm  T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 37 334 Tm (plantname) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 11 321 Tm  T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 37 321 Tm (city) Tj T* ET
+1 1 1 rg
+.780392 .831373 .870588 RG
+n
+6 180 m
+169 180 l
+172.3168 180 175 182.6832 175 186 c
+175 247 l
+175 250.3168 172.3168 253 169 253 c
+6 253 l
+2.6832 253 0 250.3168 0 247 c
+0 186 l
+0 182.6832 2.6832 180 6 180 c
+h
+B*
+.92549 .956863 .964706 rg
+n
+6 228 m
+169 228 l
+171.764 228 174 230.236 174 233 c
+174 247 l
+174 249.764 171.764 252 169 252 c
+6 252 l
+3.236 252 1 249.764 1 247 c
+1 233 l
+1 230.236 3.236 228 6 228 c
+h
+f*
+.086275 .180392 .258824 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 10 236 Tm (Department) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 11 213 Tm (PK) Tj T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 37 213 Tm (departmentid) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 11 200 Tm  T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 37 200 Tm (departmentname) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 11 187 Tm (FK) Tj T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 37 187 Tm (plantid) Tj T* ET
+1 1 1 rg
+.780392 .831373 .870588 RG
+n
+239 180 m
+402 180 l
+405.3168 180 408 182.6832 408 186 c
+408 312 l
+408 315.3168 405.3168 318 402 318 c
+239 318 l
+235.6832 318 233 315.3168 233 312 c
+233 186 l
+233 182.6832 235.6832 180 239 180 c
+h
+B*
+.92549 .956863 .964706 rg
+n
+239 293 m
+402 293 l
+404.764 293 407 295.236 407 298 c
+407 312 l
+407 314.764 404.764 317 402 317 c
+239 317 l
+236.236 317 234 314.764 234 312 c
+234 298 l
+234 295.236 236.236 293 239 293 c
+h
+f*
+.086275 .180392 .258824 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 243 301 Tm (Employee) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 244 278 Tm (PK) Tj T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 270 278 Tm (employeeid) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 244 265 Tm  T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 270 265 Tm (firstname) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 244 252 Tm  T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 270 252 Tm (lastname) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 244 239 Tm (UK) Tj T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 270 239 Tm (email) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 244 226 Tm (FK) Tj T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 270 226 Tm (departmentid) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 244 213 Tm (FK) Tj T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 270 213 Tm (managerid) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 244 200 Tm  T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 270 200 Tm (hiredate) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 244 187 Tm  T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 270 187 Tm (salary) Tj T* ET
+1 1 1 rg
+.780392 .831373 .870588 RG
+n
+472 308 m
+635 308 l
+638.3168 308 641 310.6832 641 314 c
+641 414 l
+641 417.3168 638.3168 420 635 420 c
+472 420 l
+468.6832 420 466 417.3168 466 414 c
+466 314 l
+466 310.6832 468.6832 308 472 308 c
+h
+B*
+.92549 .956863 .964706 rg
+n
+472 395 m
+635 395 l
+637.764 395 640 397.236 640 400 c
+640 414 l
+640 416.764 637.764 419 635 419 c
+472 419 l
+469.236 419 467 416.764 467 414 c
+467 400 l
+467 397.236 469.236 395 472 395 c
+h
+f*
+.086275 .180392 .258824 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 476 403 Tm (Leave Request) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 477 380 Tm (PK) Tj T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 503 380 Tm (leaveid) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 477 367 Tm (FK) Tj T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 503 367 Tm (employeeid) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 477 354 Tm  T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 503 354 Tm (leavetype) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 477 341 Tm  T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 503 341 Tm (startdate) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 477 328 Tm  T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 503 328 Tm (enddate) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 477 315 Tm  T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 503 315 Tm (status) Tj T* ET
+1 1 1 rg
+.780392 .831373 .870588 RG
+n
+472 165 m
+635 165 l
+638.3168 165 641 167.6832 641 171 c
+641 258 l
+641 261.3168 638.3168 264 635 264 c
+472 264 l
+468.6832 264 466 261.3168 466 258 c
+466 171 l
+466 167.6832 468.6832 165 472 165 c
+h
+B*
+.92549 .956863 .964706 rg
+n
+472 239 m
+635 239 l
+637.764 239 640 241.236 640 244 c
+640 258 l
+640 260.764 637.764 263 635 263 c
+472 263 l
+469.236 263 467 260.764 467 258 c
+467 244 l
+467 241.236 469.236 239 472 239 c
+h
+f*
+.086275 .180392 .258824 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 476 247 Tm (Timesheet) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 477 224 Tm (PK) Tj T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 503 224 Tm (timesheetid) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 477 211 Tm (FK) Tj T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 503 211 Tm (employeeid) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 477 198 Tm  T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 503 198 Tm (workdate) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 477 185 Tm  T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 503 185 Tm (hoursworked) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 477 172 Tm  T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 503 172 Tm (overtimehours) Tj T* ET
+1 1 1 rg
+.780392 .831373 .870588 RG
+n
+472 22 m
+635 22 l
+638.3168 22 641 24.6832 641 28 c
+641 128 l
+641 131.3168 638.3168 134 635 134 c
+472 134 l
+468.6832 134 466 131.3168 466 128 c
+466 28 l
+466 24.6832 468.6832 22 472 22 c
+h
+B*
+.92549 .956863 .964706 rg
+n
+472 109 m
+635 109 l
+637.764 109 640 111.236 640 114 c
+640 128 l
+640 130.764 637.764 133 635 133 c
+472 133 l
+469.236 133 467 130.764 467 128 c
+467 114 l
+467 111.236 469.236 109 472 109 c
+h
+f*
+.086275 .180392 .258824 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 476 117 Tm (Performance Review) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 477 94 Tm (PK) Tj T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 503 94 Tm (reviewid) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 477 81 Tm (FK) Tj T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 503 81 Tm (employeeid) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 477 68 Tm (FK) Tj T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 503 68 Tm (reviewerid) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 477 55 Tm  T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 503 55 Tm (reviewdate) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 477 42 Tm  T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 503 42 Tm (rating) Tj T* ET
+0 .415686 .403922 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 477 29 Tm  T* ET
+.086275 .180392 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 503 29 Tm (comments) Tj T* ET
+Q
+.262745 .34902 .419608 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 67 Tm (PK   Primary key     FK   Foreign key     UK   Unique key       1   Exactly one     0..1   Optional one     0..*   Zero or many) Tj T* ET
+ 
+
+Q
+q
+0.0 0.0 841.8898 595.2756 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+750 12 82 37 re
+f*
+0.08 0.19 0.32 rg
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 776.486 34 Tm
+(2 \057 4) Tj
+T*
+ET
+Q
+
+Q
+q
+0.0 0.0 841.8898 595.2756 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+743.8898 23 65 22 re
+f*
+0.078431 0.188235 0.321569 rg
+BT
+/F1-1 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 771.3718 34 Tm
+(2 \057 10) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+12 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+14 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+16 0 obj
+<<
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 18 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+17 0 obj
+<<
+/Length 4257
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.078431 .188235 .321569 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 48 793 Tm (WORKHUB / SPRINT 1) Tj T* ET
+.078431 .188235 .321569 rg
+BT /F2 27 Tf 32.4 TL ET
+BT 1 0 0 1 48 750 Tm (SQL Setup and Verification) Tj T* ET
+0 0 0 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 48 724 Tm (MySQL Workbench) Tj T* ET
+.078431 .188235 .321569 RG
+n 48 705 m 547.2756 705 l S
+n 48 52 m 547.2756 52 l S
+.078431 .188235 .321569 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 48 34 Tm (Priyangha G  |  Ferrovia Industrial Group case study) Tj T* ET
+.078431 .188235 .321569 rg
+BT 1 0 0 1 529.7616 34 Tm (3 / 4) Tj T* ET
+.078431 .188235 .321569 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 48 677 Tm (How I set up the database) Tj T* ET
+q
+1 0 0 1 48 500 cm
+q
+.078431 .188235 .321569 rg
+n 0 160 499.2756 -30 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 10 138 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (SQL script) Tj T* ET
+Q
+Q
+q
+1 0 0 1 145 138 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (What it does) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 108 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (01_setup.sql) Tj T* ET
+Q
+Q
+q
+1 0 0 1 145 66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 45.5 Tm /F1 10.5 Tf 14 TL (I used this script to create the tables, set up the keys and constraints, and) Tj T* (insert sample data. I inserted plants first, then departments, then) Tj T* (employees. I added leave, timesheet, and review records after the) Tj T* (employee records were in place.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 36 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (02_verify.sql) Tj T* ET
+Q
+Q
+q
+1 0 0 1 145 8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31.5 Tm /F1 10.5 Tf 14 TL (I used this script to check the tables, row counts, and default values. It) Tj T* (also has commented examples that can be run individually to see how) Tj T* (MySQL handles invalid data.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.078431 .188235 .321569 RG
+.35 w
+n 0 58 m 499.2756 58 l S
+n 0 0 m 499.2756 0 l S
+Q
+Q
+Q
+.078431 .188235 .321569 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 48 468 Tm (Expected sample data) Tj T* ET
+q
+1 0 0 1 48 361 cm
+q
+.078431 .188235 .321569 rg
+n 0 90 499.2756 -30 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 10 68 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Tables) Tj T* ET
+Q
+Q
+q
+1 0 0 1 374.2756 68 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Expected rows) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 38 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Plant, Department, Employee, Leave Request, Performance Review) Tj T* ET
+Q
+Q
+q
+1 0 0 1 374.2756 38 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (10 in each table) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Timesheet) Tj T* ET
+Q
+Q
+q
+1 0 0 1 374.2756 8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (200) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.078431 .188235 .321569 RG
+.35 w
+n 0 30 m 499.2756 30 l S
+n 0 0 m 499.2756 0 l S
+Q
+Q
+Q
+.078431 .188235 .321569 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 48 329 Tm (Example verification queries) Tj T* ET
+0 0 0 rg
+BT /F3 11 Tf 13.2 TL ET
+BT 1 0 0 1 60 311 Tm (use WorkHubDB;) Tj T* ET
+0 0 0 rg
+BT /F3 11 Tf 13.2 TL ET
+BT 1 0 0 1 60 291 Tm (show tables;) Tj T* ET
+0 0 0 rg
+BT /F3 11 Tf 13.2 TL ET
+BT 1 0 0 1 60 271 Tm (select count\(*\) from employee;) Tj T* ET
+0 0 0 rg
+BT /F3 11 Tf 13.2 TL ET
+BT 1 0 0 1 60 251 Tm (select count\(*\) from timesheet;) Tj T* ET
+q
+1 0 0 1 48 212.38 cm
+q
+BT 1 0 0 1 0 4.62 Tm 15.62 TL /F1 11 Tf 0 0 0 rg (The last two queries should return ) Tj /F2 11 Tf (10) Tj /F1 11 Tf ( and ) Tj /F2 11 Tf (200) Tj /F1 11 Tf ( after running the setup on a fresh database.) Tj T* ET
+Q
+Q
+.078431 .188235 .321569 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 48 183.38 Tm (Sprint 1 outcome) Tj T* ET
+q
+1 0 0 1 48 150.76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.62 Tm /F1 11 Tf 15.62 TL (At the end of Sprint 1, I had the database structure and sample records ready for the next sprints.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 117.98 cm
+q
+.078431 .188235 .321569 rg
+BT 1 0 0 1 0 3.78 Tm /F1 9 Tf 12.78 TL (Project references: ER_Diagram.pdf and README.md.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+497.2756 23 65 22 re
+f*
+0.078431 0.188235 0.321569 rg
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 524.7576 34 Tm
+(3 \057 10) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+18 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+19 0 obj
+<<
+/Contents 20 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 21 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+20 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1139
+>>
+stream
+GatU2gMYJ*&:O"KbZe:"Mtc@l&4g]MBqqPCE?#Nf,d\iOf&/Nem3"jWj&nH=Ct%#>RRi^mh/d3%baDUD0_?.tJ#@@<o)RY@0jk(!4^a!]"@Ea:&Mbo,;%*`b2PD*%-((/3,S*BKKE*n;#UofN^UW?:2HUHC?k+QVDuK"&nN"79d@EMkoU\te^-hCiK]GOSj[@$Vp3nL*Tec,h<+W*V8tVgr8R%qgj\]9uM%+OabX08-B(7[/d:SB%qNCiCYEXo(`T`>IUaRa6\kBoJN#s)e>QXg)kc5t3r!Xk[in5g+P#+VeR4MB3R*&AoR]U2fV>sgq:)L:HAT!p(Q4+_?]gf8H.mNujr!"fVhRil='uM5e.L9OGE1a*$&T60pO$g.6J["qgAhoS-FF%VMAt%"e#f6aRcPLIAi5,rYF*Anfo-4!M[JG&driR8X3J\C-nUU\h6q,5lYB#M&4Vs[2:r"iLE<_VjG#i4JN@:Ga`V+6T\L"X<Dd<;M>`18nNe?)i"&DkQ#VS/QB-S0IRr#@"/,83%]dq^,S7'7%S:Yr(J2\MZ4,A")=Z`?lR&qkKXsr(U#0so]JWnQ+/\,^CVcCpqDpOZ<WMN:o\a#KES$]OjSp,m6JYnqVV,<\Gs!K@qf#C/)l?rYuYgR#A[X[V$_515'ATC[(ko>)u(V]Bb@^L46DR#`Nj3iZfARgb6Z.JtTS!T^\'Mco>d:04W=4rs09%W,OgEKs#1rc)G_$\'V0M2;C(I,!+N)a-pao<Z\XCb'^QXSBU*#O$TO(6SR7IXVB*c*$4fJNcVALnp&Z9bsPW5EDrHOLRaVmFP/XZ.FK[7P5TV)"4U)D4ERQZ]51+D3t)'(i=pmom?"h"]hkBSAM"9rBo@RU&eBVqDuJERNXn&W3'cWRqWe;mI:=k5NNS*K<T-4^`_:C37ZqMXBSD(b,8Z-0f3@d`r.k%:1i+JU0U(&q*34[`8<YF,7Q+Beu/n]rZ?!4feaB^:PoqVO=U\^DN@%bIo[8MJ)qlei16EO.EE$l2[X-r>23sNe[WThru7lr,CH:Wc.aVMYUo:2OasS:I";mcJ[>\0(hl1RcVl0qQ?]`I\*'Qq46`YJ8-WR")Q;e)fqof-]<F"E*BiMh@hPV)f.T_RKee$"(k+*3W~>
+endstream
+endobj
+21 0 obj
+<<
+/F1 22 0 R
+/F2 23 0 R
+/F3 24 0 R
+>>
+endobj
+22 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+23 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+24 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+25 0 obj
+<<
+/Contents 26 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 21 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+26 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1461
+>>
+stream
+Gatm:D/\/g%0#*j_/F0$WFs>=mGP]`R_!@_2!nO\_gh`>Q=u9Hr6germ0_X05>$)=AZ`WT],"+.8UO'k%n.,8nX&IcFTue+_ja:#KL5SSLhjO4cQS7./DC\?LO_gFJ3")iLD&a/5s??('ahn1.^W3k<RP?g!Vg.0iXAT=haKKUbB%n1&,4IfJS._$rY+;K=qq3/>m3Uu.sN(l2,H4,=Gj,-ZHBp\"/O8jkisSJl84#"R-Ru+B:]l;G\Hdf27HC[4)IC*qK@%C;i[o,\sLMpcQBV9XoSG)\.hgV?P3jTHrHAs9R$nGZDaC'btA(K<H"H>"0f[Re?s\dHTPbm+X=F8f%((MiHN!LI[b&9BbX>%&E:h-4G53+7(F&,K%8!/:8"ICVA@RjJ3TSsZ2p4Rbi.q7q>`J5#FI(&]8s9%R^`eCnYdPW+'Z*>'\QDg4:BO<0(/4I3M-h\H_0>@l<aqpf7m?.0%@R`5asd"gM(Sa>*]L^Cu?M-ia(]I'6aS$FkU9?oK&N!@#3%Ek@+9P$l=^\=^3(X=/Q-I?/&hZal85?.Z,.HhrmLR3EaX;Ykqk.Dg<A)qUmlTB]>pp`IdhGbiN=-Fr;L^5"DA#i.E^A;.\1m>i%p.ltW4S@Ue;=U[U$t_Sn?Zk]lUAO^8tX#ct;>Yr_iss-0]So_P0B[*1_4MC0Q3(Gb%H>"J00&RU<nK/)-=Ec_3r8qT.<_<mjI%J=>ChfpC,O/iq'&@GC8RG)]%J\an!X!E0W0\nIjh:kejBPOgr9"=sYR(4iT9]T1[mj?HSH4m>TQu*f(1P"N7s,3<J7bG64k"?rrXSa":?.]*/qd%6Z)#j@a,qX>ecEKNuph6TQni9iS8WdMX.QKO6i$mb)l@'t$cuO<<GR1'HAc/]._Ro%33R>VLek,OnGCDK=0>iQO3+pGD%^/WfVd#;H4Fqj5F?G02_XUG,S:DMW<[^D"IH"6MK`T]*%:aZnK@Yj$0(MN(f!=."F\BVCbVMeK8Cu0,+o*M"fctW4_apq?ckqo5leK"<P(rWMgL)GphprVO,KPj,N'Rq9\.IoU!79`0^<MVY!YK=-[>CQq5m3(O#sGd%hph5T)U6,Q$I0lVM=SG\OmOm1GW\r<'LreF\'?C^*:.7-D8[*SQ%$aLJT5f$?I[P4'><309pOspduV[r$B='CE(ItSDbDc^8smSPE%d,DX^?cl4f7G^b9U.P&m(U>ki,-Q^lu5b:[o_r4h!jX!A75]XaJ<U]Fm;JDs'M?f395`EQK:ZLr776[HGM=;HCnCR0[!#aX0Z$>ZHbSheG9<?P8<EZV,\LAaqsreQ)Y[&H#BrHqn6UocrK*6=2!_f)YZtE9o8-X,St3:\jFJaEWl.%(<,)X`[9bh'Q$up--?K53;?\T\0mH9:AA]+dECC`4'lhlVr:'-2f"dd4N8QriG<>C76js;k)KR2E<"jb(4E1Ao38ANrB,3qOt:~>
+endstream
+endobj
+27 0 obj
+<<
+/Contents 28 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 21 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+28 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1201
+>>
+stream
+GasaogMYb*&:Ml+baY)UV=LVoqQe4$bm&%6^fJ'#!=H\U&uCcXl=/7.5JA+0FsO2#`AS!]8=hUnS2iD0@_U?PWtaJIK!ugM:^5;L:uMb;5/C6@jq9liS:XCdJ8klJB2j1#jH!qs$Nj#f(=m:UDeXhU!q8Pe;$q7@qm-"ln(13W$d60$c)k,i%ad(#Il1FAL^=2nJK#"baVp&`mtEBpX]t]s=s.=80!<MU]:B+eJeYrBI-FciJRptl=aS:n37DC`[*b!JVmrrph<"05AWKUoXoWtRI*d/Qfu4;9Z?903H)qXgc8X8h<iXMCPgt*;9u$d.1?&)XpC>998JrhV[DX[[Un:GYT1Fn"36%.Kk9Z?g)KMCK3/b+5':_h,a_%`!1$jq:n3Z88MfNmN]NR^2Npk/2htT)oFICqhk&^Rb+jQ!$;lQ?UU(0u_82>t.hQ"4^F]QNJ3M\-'O#k>%V`<:D<LT2,8lWO>59K([4LZr)D\o%[?7j269(%S&A$b4Sc/p^l`aO4=o=+^q9VC*FD,N1+k!70J,Kt4bq,-aD91$_uq0\].&6H=90(LJZQ6d$`(d/X`A75u,%[H/sP+6,m^?`10hT*7ANG*m\)Qb'A3:]n$p^SOi1Du2"#/AFS;=.g3c=\,GT[i(b7iq(0k"t+NPOT3A/bd,gb]J8"G;p:Mom"+oO)Tno.)T;q#p'reDV4+I(-ei_;FEM2d-C/rmILW()IP[+H,GqcZ$b+`ZdE%;OJ:98$//Mi*J.;,K..Rs2naOY>*[]>E,2e7<f\VEAW9UZ6_::+0kJdImb($0+i/M0dTP,\T]AWf:"M?5K4/mVn&@r/?[)/3//(_s^PJB,_F1FF.br?B(M2PlAG"/>%nIp$&#r6\#&`?oB58`BmPm5':"QgRc_<AV-L??jU/]gFEkb&F.ZKnIZ=R_=iVjfD<(Va/Vgj]Ubl1I.V39LtE@@k&kJ^o:;hlV"fkFHHRM2lRF<GhS3XP#V:/?aU+(`L`:.*1.dsab:9J'g=81PQ2ejS/b*OIa:1mL5i<##`mlBW?[A[H0)Yqd1%-:)]]eXjLdR-_Gj.Sa6'4HrQ]9U$P.=Qa_q#P)g0Q$"X/f#;fJro3/7ag9o3fW".DTOMTtGT-gT/bHAUPuI2#lVr-(^VcrA2:/[9kI]ZCC.AjTaA':6N9.eqT9E%7%s:":DjR'Gb"]KciTq(\.`e7~>
+endstream
+endobj
+29 0 obj
+<<
+/Contents 30 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 21 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+30 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1171
+>>
+stream
+GasbZgMZ%0&;KZF'Q]V:E3plZlEItm-;Nj.CG0L8MZO(uK$?8iF`9o4])hct*?CY(Oenl`(m[/]a5QNc7MH,WC&PZc!'Wj@iKaOV&3U$T%Yn^%PN^46I_]4r%LiL%$?06>Kbo?pS^e>WPgg>s$LfZbffT7!F<Sfbim5U7pYYC'_$=(j=\e,sEs^7O&H1$L.M1VTL]pOm)C6:9U#34.%sphHRi7C&7$i+1GqEY0A0ADN0OK(tAI>JM9JCMnYH!_n,%8/GdZ]p=l^Y\fj>kM0O"oDjr!.0kPq&Ag(oI-&TM(Qg.GUo^Y_PrS-0Xp(I=>CN,?$;apqlccA04H6M%NDG^gm2rT9Pt(RW<P)R:rQl@"^e5A5YWa=mD'5>\<l?Ga;7F%ig=@>Y=CRc45tCa;fMZ/tS/][)_1!2!g;0jeIL2I#&;I#u>PeO?a"XId"!S2P%#ub6ZH5Mq@l7I;qq5foG!;U&M$s)aQVoFXafcbC7%c3K7ZPPM,"X!Y]`5N[EZ'2`L&\F%2O@7HkP\kG'MZan"bBL37al%fYMm`r<B[*'qq9PAm()^M]Br5@3L:O6=GqG34+]=KUNQ@QMQKp;\uHn`kA7:V.MHitXBWhTr*X3K.UWIKH*Ts#kqe#RRWGs&R2lKH^\ln@d2V&c/&pEZ:G0[`1.W_F>qECI1DPfa(luop6ioD1mkWFtnZ$NKDT>2hj#n&FqO=)@4['Kea2eN+:lfm^'';W/Yr0#eSZ]2W!E*S#_No\BDMHTf2>tN-=#ED=#/3d'XClnW+WHY(*C0J_Ycu%7J,5GV<l]ZbC5t2u;/*B]1gT3BbO@edntO#VEQQlCh$WS8TZ$q38th\pjdJ[)OfsKgBAPrHe<TaLAjZ&PD`m^ZdR)/sCZAJk_A=1,&;c]5`[@4bW4_I^85JACs5:OTug+*PkAf@T=?[G[p;S,L[?>XZPE#[\/'p2H&-l\gNRZDql)Heu[IW'`07:TY)YulN.GC9=]a99qdMGocc(``dT?FZ8b.i-(N;XghKBc4haY4WrBn8m&HXConJ?#auK9D=g@Gl#1;l_?5L.IFBNIGF`FZ0Rq<(T8hb)t?Q8Kr-QD\fOUmY\@tt7K*;"h4G"V&Ym@o0RUZ;Q>^?h.Lm.Z2PhC7`:`oHd[#p@'r'N5mM*"Sa2X8*0UZi:'_EW,;~>
+endstream
+endobj
+31 0 obj
+<<
+/Contents 32 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 21 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+32 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1220
+>>
+stream
+Gat%"?#uc!'Re<2\8V21/;o2"a0^8N'9[V*NAH;G0:qDVTYrZ(]E6l.Va%n^%hl8QiZ3B)D/kT3Et7r%J;u9\I0OJ;M%<s3#nRIC.hJR4n7U\U-^nr+bTNPjgSP/[c(K`Z%]Hk#$:9=-'neIFr0K7qbQc6F^gG"4o6g**rR1n`K(ldB52\Tei;Wu[70=uq-nC.QXkEYP]Va-AT3J:hf:A4UNt5?I<k>e&8Lcj1@1A`0)R[(XrJ\Rna#H4%_I)Cq,Df?9:EN](_5]peWb<cC\!;J*J:@T;V,HP9&hm%s,0Nt3@^o?NZ%5/N'!f.UG?kCGS=D@Zig.,f[S\iT+5Enu2t$>t51*a#(!Dg(_K2a6mu*O%aY3TKj6`^22,XMP7kI6+(#>30n4+c(L0VC01'<Yl\0Y,XH(eb,b\ikQm@e_gIg5pf13:-k`Ge2F27RY>lc!u*_Bp$i5([1R`k.%'DM60aEYLtpc0W=.H5!2<.7ZYuOB>db/-RA!IP54i2OdIa/0+f`BJ$QUPTqSogR@_d(fJ&EC+YSK-f(L;,A>7?FHr=bm<S#tP!Q+b@37M]RiH\@be<`/!cAhGDkFSX%;Tm3#Bl%pj\s!AYb1g2$#)0B736(WF6k4l?1\_h0q1*&q*Ck;D.=?`UXDBLSL+t_h"=8Dmu;B"Ud^FWqo;fO?.\\G#Ch#BYrmdl&+VOnETL_SPcN#99mh][4rhk.\"$=D9j&"shYulo1bdbRB!@&t8k/M1.5;h!9kOuPS!`R+";s,b7^n/]N_oGud5"Bc)m0JO2k00"2*o.meou])8r/X(.boZ$8[f=\>c.m/IZ[875p/+s$t1YqPY2seRMeg#Ci^Q<=&Hmr4N\q.OuI2(+tnZQC`%J^r'm'rVC9+T'M.MGs6&c'6K_(UTC:Ti]:TCYr=/P+\eP#i*E8A7+#Wlupd_=u:g$f<A!e;VBd[h9Qq@h]n5WYj@4<UJ=8j@4b:j@?k$"+gg%=%K+5K+=<,6aUfK!19VocB)=&A'.8ob2077J&QrNe)&$Oe0?&AOKC&60u0IrMG&aKiC-^j!2qiA_I^ATL;E3WNfk?l[$QV-ssD^_8+lF_ZTP1.R@#"<23)I(CabE>4Y`bsk-;Tm#oX#>Tpu'K^3%R-B7d/pt>,o=?p!nuTEgk#Yn&Z'L^f7/:_G50SlNR'k98ea1ENOGI/Yl,VL!9=@ds$WEK>,!'#$+1_q0rrM1r+C+~>
+endstream
+endobj
+33 0 obj
+<<
+/Contents 34 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 21 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+34 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1189
+>>
+stream
+GauI5>uTK;'Sc)P($CV*$*HJj0tl7W93Gk0aop2eJsdVkMo8oA:1X[!RJlZ&CrNXmCcARs!gD9&cRYPVYG=O:i#f)8-Zaf^+h[VAJMIN"J-ne3GRc+[JO;P,E!d*JIE!QmS5JMT@&=0/#Qm]!&@N(aVf]$mI..1Ii>c0Pq)&*BO6_#Z#-KT!B,C?g&VT$aI(^"=KpX9BR.'h+;US/Lp@l6Yn_M@0^F(Uu^6+FO&(2r!q(N%&4GS41X_nf^Z>Gc4S+*Rs=X+6QoLR<,\>TUSC#YCMV_\LS!<3+JeAc%nZ%B;=>3:Nq<<B'F>:s<XEXd<!N)n[9C/)g'j%7S!PlkPd8aBY[]iamh5N,CKV/gql+-qg1Su=u.SuXj8mN"[MJ2stH3kMm_)2Iu#I_r<XP-)+ZO7WL/eWJtVk1*aRnfh(T4b?)P=&o8FM"F$%@]n0(N^b^(WLDhZioM^L3l6H.+BOCTX.,m`/m[)fFdJ_M5JKCm_Hma?SJR&+3;cs/))YVF^ZcgIa02%*2TLSp";f\QkLdo_F,pXHIsfHHIVt2&p@frF;p@sZX!#]BpP#3=,/2[p,l/gTkIAjuNU,)@@GZ['$Xo-@\k[W;jN$m?aJJ>e5qheLV<e85aNQkg3e^_F1jQj=bI`1/`,hKqZn=&=H4EP@V6%X8$(&+^)IOj;BpQYk'sdnQ(4a6f\RuB.h9(DYA(eg<ZcB.cFcnoSm]Z!p8fNu&o3Q*OQPoG76lUOrl\AdQ&bq>sXmt,<Cp`l$]scQe28Bfs+%d@3"71[o)f)q9d9V,&+2#otgga?S(/U5j*!.TPAf][_.KaIp(/T.CTrDS;U@A.0:+dG4rYh;cG$FJK:A:_IM*Koo*lu?nQ\e&J.+:2P=TS@hS/8lMgh5FqD0@YXTXh<hh4j6[*a4f`%3"PMDd`'CUP9nC+;i7j9@k)h]2e?4RquX0:7dZhKhj`B3;$YP5i>$ghX*<7DH2?q'g(RZ!e08TbcjEB^$HV;+e+YQ0:UJ*i#.goi`Y1W('a>@d5.j^HE>mk^D;<H)HRUA<:j:oo\5sG6*g%<aVl&8.3r*U(2EL9A\$+[SIDSW3`eVD<f:h`PuUbf>*Spl,]$?C1b(-_=AhA.7+1XOYO\M^%X7Zhp>$96lFD(dFLP]g_Rb7T29;An-l*d"=&q*k$PCe(BT%haN<9[i"38*X%f~>
+endstream
+endobj
+35 0 obj
+<<
+/Contents 36 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 21 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+36 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 955
+>>
+stream
+Gau1,?#Q2d'Sc)J/'_GSM,8#)5.%Au9A=,[>:"C'WAJn:D-6VTN(Fh"5CUU;8KqQk\gC8U*;_n^4FZZ?YgaWVmpuQ>)SjHT!e__A!(9K^_%fXrO_M?IYn<AEo<:s*Zn\;8&)qT)VdMcUSq?87l7&a@M$L2%6]f+2Q^dfKbI^\4J]7#(G-/b(6gu+JGP.1u#a8-lH`#CH74TepJ),&U4`&C@8%bVF=6]WlPj8(sK*3TB:$bbJho;n!@MJ9ce6NrkOncLNX/@G:kb;r`Zt8L^MSTJ307\*r7(.phbgN`:V2/4^(EtB\Y[fbL>Sc:AT0T/CO`.7#SOQc@4]1Hf#$ZCaZN0\@(;QYJAhnpOZAu7Ck90P_8"1oT"M$#N2A(Fn0]P0hR0<LFb%5d69$d%4M&O@dojTrme5(#cCG$Y`Og&rL/&crDf/I[o;82IZG[4Je)Ke2XKjUuM-Fp^";O)(61.r7Ob5D7K5D/!`G*CnVLTA&O67)/MhZ.3&(gGX`=@dk["q^Ic/5+M3Ypbk[GqR/3a7&o5WGUpcl&HD"HiZF748E[#fJT4$Z;k,\I9X,q._!7q>ASi0q`;18o1Zoc/TkFY>\8]2iAhQI49Y@0gMh:]oZK:=[qB9:n9i3c4MXo'=(#'?U+4Ih'2#CXdCW*GEF:i[]^8asm>bXRfre"gUCP)FG/t#Y7j1rdA2ZsYU"5P09Yc1[:95NI!$T).3k6>gB>=WZ0d.U?m+`V(EGNOS`B'$FWalCg(=[NTLKi%<V5CNs1t8^VpJqJA`9j>Y9Me)dOG$=X%sLMuC(3-q2_9tULcO4SIl0n8H,$ND[7B=rl[$"t574f4&%^@9\Qu90Q+E%l$(cn%7?qkCL@*I@bBl@s=C/4VI-?cH]=[\ac(<D#UVukFjnS8Bj1#"ea#"SmDh+*Io^fAfdiPanK@^Y^@Wrp%?(CBbVgUNYq@0gkL9U~>
+endstream
+endobj
+xref
+0 37
+0000000000 65535 f 
+0000000015 00000 n 
+0000000109 00000 n 
+0000000232 00000 n 
+0000000281 00000 n 
+0000000534 00000 n 
+0000005661 00000 n 
+0000005768 00000 n 
+0000005875 00000 n 
+0000005987 00000 n 
+0000006092 00000 n 
+0000006353 00000 n 
+0000017843 00000 n 
+0000017951 00000 n 
+0000018059 00000 n 
+0000018167 00000 n 
+0000018280 00000 n 
+0000018536 00000 n 
+0000022846 00000 n 
+0000022954 00000 n 
+0000023156 00000 n 
+0000024388 00000 n 
+0000024443 00000 n 
+0000024551 00000 n 
+0000024664 00000 n 
+0000024770 00000 n 
+0000024972 00000 n 
+0000026526 00000 n 
+0000026728 00000 n 
+0000028022 00000 n 
+0000028224 00000 n 
+0000029488 00000 n 
+0000029690 00000 n 
+0000031003 00000 n 
+0000031205 00000 n 
+0000032487 00000 n 
+0000032689 00000 n 
+trailer
+<<
+/Size 37
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+33736
+%%EOF
+3 1 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+ /AF [38 0 R] /Names << /EmbeddedFiles << /Names [(Content Credentials) 38 0 R] >> >> >>
+endobj
+37 0 obj
+<< /Length 24288 /Type /EmbeddedFile /Subtype /application#2Fc2pa >>
+stream
+  ^‡jumb   jumdc2pa  Ä  ™ 8õqc2pa   ^∫jumb   Gjumdc2ma  Ä  ™ 8õqurn:c2pa:354646a6-c4f4-4b71-930f-79f298f8b259   ™jumb   )jumdc2as  Ä  ™ 8õqc2pa.assertions   	πjumb   #jumd@À2ªäHùß*÷ÙCic2pa.icon    bfdb image/svg+xml   	wbidb<svg width="716" height="716" viewBox="0 0 716 716" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M508.749 317.399C516.777 287.314 508.991 253.884 485.389 230.282C461.788 206.681 428.36 198.895 398.273 206.923C376.231 184.928 343.39 174.956 311.148 183.596C278.906 192.234 255.45 217.292 247.36 247.361C217.291 255.451 192.233 278.91 183.595 311.149C174.957 343.391 184.927 376.232 206.924 398.274C198.896 428.359 206.683 461.789 230.284 485.391C253.885 508.992 287.313 516.779 317.401 508.75C339.442 530.745 372.286 540.717 404.525 532.079C436.767 523.441 460.223 498.384 468.313 468.315C498.383 460.224 523.44 436.766 532.078 404.526C540.716 372.285 530.747 339.443 508.749 317.402V317.399ZM470.899 244.776C486.892 260.77 493.488 282.601 490.687 303.412L415.577 260.046C412.411 258.218 408.509 258.218 405.345 260.046L317.401 310.82V277.526C317.401 275.191 318.652 273.005 320.676 271.837L387.644 233.174C414.178 218.353 448.346 222.223 470.901 244.776H470.899ZM357.837 311.144L398.275 334.491V381.185L357.837 404.532L317.398 381.185V334.491L357.837 311.144ZM264.776 269.693C265.207 239.305 285.644 211.649 316.453 203.393C338.3 197.54 360.505 202.744 377.127 215.573L302.014 258.937C298.848 260.764 296.898 264.144 296.898 267.798V369.346L268.065 352.699C266.043 351.531 264.776 349.353 264.776 347.017V269.691V269.693ZM203.391 316.454C209.244 294.608 224.854 277.978 244.276 269.999V356.73C244.276 360.384 246.226 363.763 249.392 365.591L337.337 416.365L308.503 433.013C306.481 434.181 303.961 434.188 301.939 433.02L234.971 394.357C208.868 378.789 195.138 347.261 203.391 316.454ZM244.775 470.9C228.781 454.906 222.186 433.075 224.986 412.264L300.096 455.63C303.263 457.457 307.164 457.457 310.328 455.63L398.273 404.856V438.149C398.273 440.485 397.022 442.671 394.997 443.839L328.029 482.502C301.495 497.322 267.327 493.452 244.772 470.9H244.775ZM450.897 445.982C450.466 476.371 430.029 504.027 399.22 512.283C377.373 518.136 355.168 512.932 338.547 500.102L413.659 456.738C416.826 454.911 418.775 451.532 418.775 447.877V346.329L447.609 362.977C449.631 364.145 450.897 366.323 450.897 368.659V445.985V445.982ZM512.282 399.221C506.429 421.068 490.819 437.697 471.397 445.676V358.946C471.397 355.292 469.448 351.912 466.281 350.085L378.336 299.311L407.17 282.663C409.192 281.495 411.712 281.487 413.734 282.655L480.702 321.318C506.805 336.887 520.536 368.415 512.282 399.221Z" fill="black"/>
+</svg>
+  jumb   )jumdcbor  Ä  ™ 8õqc2pa.actions.v2    Îcbor¢gactionsÅ§factionlc2pa.createdqdigitalSourceTypexFhttp://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMediamsoftwareAgent¢dnamekgpt-6.2-solgversionkgpt-6.2-soldwhenx2026-12-16T15:58:49.565947ZrallActionsIncludedÙ   §jumb   (jumdcbor  Ä  ™ 8õqc2pa.hash.data    tcbor•jexclusionsÅ¢estartá◊flength^‡dnamenjumbf manifestcalgfsha256dhashX *¬ëÿøÎ%7@iÀIõÖÚ{p∆ SŸ«Ä¢Àî⁄‚ïcpad@  âjumb   'jumdc2cl  Ä  ™ 8õqc2pa.claim.v2   Zcbor¶jinstanceIDx,xmp:iid:56055f8b-9253-4626-9896-f1a3b84ed3f0tclaim_generator_info£dnamegChatGPTdicon¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„ÒkspecVersione2.2.0isignaturexMself#jumbf=/c2pa/urn:c2pa:354646a6-c4f4-4b71-930f-79f298f8b259/c2pa.signaturercreated_assertionsÉ¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„Ò¢curlx*self#jumbf=c2pa.assertions/c2pa.actions.v2dhashX ∫	\[üCZ÷xèV›⁄∂¥ïõ#>á>(Ì©CO¢curlx)self#jumbf=c2pa.assertions/c2pa.hash.datadhashX ¿0zGÉGÃZÄLÔÃ≤z,]–›ó≥{®WÍábÅAhdc:titleiimage.pdfcalgfsha256  P8jumb   (jumdc2cs  Ä  ™ 8õqc2pa.signature   Pcbor“ÑYË¢8$!ÇYà0ÇÑ0Çl†•¸ÈpåÚÄ1ÓDds0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0260422155105Z270423155104Z0G10	UUS10U
+OpenAI OpCo, LLC10UOpenAI Media Service0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ù∫jLMóÍÅâ∂—æ^XNr°ôﬂiq|Â!#”Å¢5úL£J<Ôn+øÊdÆ◊ÑKi$ZcœÍv
+ê≤e€|<ç·˛¡3wØ'ﬁ; :¥cáòÕMúø¥3D™T07F∏˝öyDsWU£c|›¨X/ÊzÆﬁ•ò√ìNHZ¯‡|§íK’l∫ ¬*»íæu‘îgµW™jöm00,◊Uaåj“S∂ x^ECûNí£ÄÒØ[—≤Î˛ãÔ∫◊7	ï´d-ô…áö¯ø.–ÁcÄñöy†7ì6£5…H…,òcÈDõ5¨πßSlúhs»
+9ÃIÛ £Çg0Çc0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0o+c0a09+0Ü-http://crt-c2pa.ssl.com/SSL.com-C2PA-I-R1.cer0$+0Ühttp://ocsp-c2pa.ssl.com0U 00
++ÉË^0)U%"0 ++$
++ÉË^0UÛùM‘Àùr¯F
+vG•hOt0Uˇ¿0	+ÉË^
++ÉË^
+03	+ÉË^&$019bc403-5cd7-7669-afe6-fdb17177d4280	*ÜHÜ˜ Ç Ç8óle°7 Ò˘Ìt∫’¶[5ıglœ+fi@Õı¸“rVﬂ ï(Í¯fﬁBC=¯x†h(â≠µÓ¸ı2“å∏_ÁlÄnÎ[|ó[0Á.B∏∆pö˛˛ 	¨5F’†åIEÄ√∫íU«Zùo“Îÿyõñ:ºDê44}ÙA•3ó/.lQR
+m=I∞À«ÜXÃ‹Óû.È∆9∏3\ ⁄Ó W3T.p(J%)Oí|.“˙›g.zËPx9Q∫É:⁄à~ê#êíıbXöÂ¬®sÜû≈ÿqÈÔ\d{ëÓ7/vòxVdÁoB—}íºÖjomdÖÿˇ"ñÌπÔ≤–\Ñ}h]5[K±≈iHyÊhé†ƒaò:L¯¿$yÂ¶h‡Ô˝÷ê÷.-AduV_ìî∂°úä<∂¿ËmÛ≈CÁv,h§ÚÊÀãàïË{*r$Å=!∆cm/%Ä£ô[™)•˝GÍ·˜kÂ˚[P&m+°Ç]1ı›b®|2‹L«•,r0PÄWìÇ‚ËÆ≥ßØY4ÆrÔ*ùÆx¨‚3ÏSµ…ô“(®*7°N´¸Ã~Xõ'mE·¥*úΩ0W°1. .…‚»T€°íOæ$5ò˛/i‹∏M„ﬁ/Ëlı¡ä‚”˛rw”®+‘WóÆáÿ æì∂âYS0ÇO0Ç7†'+c»ÃM-õÑQrlÙú^2QÆﬁ0	*ÜHÜ˜ 0O1&0$USSL.com C2PA RSA Root CA 202510U
+SSL Corporation10	UUS0251222181730Z301221181730Z0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç À:¥Õ∏úÀ)V∏yß¯kˆ˘ÿèr√¶ò≠*A⁄a.GRΩtQæ]ÏzÇ∂¿˚˙Ë'•ãË˛bÛ`Ò_H ssï‰NnÃNz5ﬁX·◊Ç‹“GCwõﬂHàyü£9§YN^‡NGóÚuB◊v=∂§"‹Ì∆o‘rFå÷Q«µ∑zÚì˘#'’ÄPuäp†hÈÁºÑ(|ú*Í)©¿/˛…vFU∞/cÍ}ûÙ∞D§@ﬁ@6\DäTkWHˇªo§’Íé¬◊|ÿºŒiø† MìE;ô.y“œûü)ªFŸxc0ñ3Qú^ìm˙Â4JXx≥)l]|∏uï<ôw!{ÿ¥JÎ⁄Õ«
+÷…¢ﬁÆó≥∂Qñ⁄íõ√≤ªPƒ˛∂§Lï]-íjObÂ‡*˜i†ú’πì ⁄—ª^O∆Ø˘)L–…ÏÎÛ≤qP{v'hë˘Pà∏w5ÿÕ°·◊”)ÁJ∆áTY$¬g≤m	5€∫Œ∏F•‡ã⁄·ßüjŒ`“ƒ˜¡ﬁsyU‡p¥ÔÍÃ«˛vâNf
+ià-Ì√F¢*‰å‘úWF-Xb’ ®˙~¯¬ŸajÀ5]†ì£≤e®/ÌÔòÁ¸~∫HÙ™°q¸ìØÍßNsài’B¿˘ÑíÖOÀT≥=:¯›)ey Cûñ∏áXñ!Ô—ë{ £Ç&0Ç"0Uˇ0ˇ 0Uˇ0)U%"0 ++$
++ÉË^0U9=G‹óèØà{MsÕÂÓ§•*0U 00
++ÉË^0U#0Ä¸*Ju:Ä˙ôcìsWÏæì∞}√{0x+l0j0$+0Ühttp://ocsp-c2pa.ssl.com0B+0Ü6http://crt-c2pa.ssl.com/SSL.com-C2PA-Root-2025-RSA.cer0	*ÜHÜ˜ Ç Œ6˙>Ôñ6-éØUfˇ{+ kVıÀ≠Ω*Å≠•¶–M£>ì‰ìi’‰å®nÊ7T‚%úÏef(<3=¢ö¢ªÕgdJÁæt!°n√´&ƒ;,⁄Uπ˝GN‡çxõ7Éƒt;≈GaÔmAr§€]CS…ñNÂ‡:ﬂ®›.—ØXó÷ÁÙ_r#<kœΩ9´åì®èßvY>·íı˜Ÿ˚Fb´nn‘àF†≥/*j_•N⁄¯‘¸ÃŸ£<©wE
+¡˘òπ9ÀÃ°q¿*Çq”‰ˆ%‚Q!m÷ﬂ‰SçoJ}é^¿∫’wy!ÅzŒÌ˜õé∂≤äBVùèkA*˛kúãÓ£(œ_ÛÈ–d÷Ó¬âKÎíœıØ¬'M∏ë°7%ôÊ˝Ä‹Ùº«7{æ¥-gX/Á√≥ãqÂDz0∂•≤u>[#~;”T¶:π«Ã3’j5zÅv/˛W⁄i¯>?ÔTèã{F√cû˙Ìƒ/pÑ+ˆVÇÙßÀ$◊l^${:Ω©X;i≥úè“ptˇãn&ª√´E«SñúGµ∆F´^ı¸àãh£5Â|jïeµ´Îπˇ∫∏‡õJG≤ŒÏ/â}ÓØúMƒ…Œı2=è˜&4˛"ãzÌ˘^^g_Q[€$V˚—Y°∑ﬁöf	∂—Ü.˙}~ïyõDf|6Öˆı£gsigTst2°itstTokensÅ°cvalYä0ÇÜ	*ÜHÜ˜†Çw0Çs10	`ÜHe 0ÅÜ*ÜHÜ˜	†wu0s
++Éø0010	`ÜHe  ⁄ŒŒ÷·å˛(sj∫Œ' m•Â˙<—ÅLjJ¯Rê-tøª´A®∫20261216155849.686596Z0Ä'$y™±˚áH†Çf0Çˆ0Ç^†a€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ 0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0260408174626Z370709174626Z0u10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Leaf0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ Í ≈≠î˝˝'ü«xßa ˇ)a*˚°àÕ_®¢óùâ/ãë»º∞ñê=UÇ¡ñé6j≠âiËê€,D2É®
+ÕwÂ5ËÓ®d[˛∏‡éùÁ °(√5›ß7È"˜	Móö¥Ñs¿.|©PG(†¥i∞á)zY˛5B˘ŸiRJ 7ÚhÃÒ-∑Çñ KF\=§Ü∏KEf8¢NM' ï∫uÃNájüt√ $_ƒ~\Æ˛ÛïÌ ëﬂ<ıÜõ*^÷–›…˙»M√…ÑZI,‰8s`R∏LÓ∆Û∑∂ÿ›j©Œ ∫]÷ƒ\5dÚ#S?bée]p+‘…k	ÅERËWÌZF]⁄]vú%yhÉQ§òÑuëròUˇÿ„Cb±Ìig'Aº≈èÚj+ÉIË·-4ª9ØgΩ¥ï»≤ΩEgÕràî_UK,≠ØÌ•Ù$Øw>ÉädQèëå9ñK∞=Æ˙ô°>å=æ6°.ıcµ £x0v0Uˇ0 0Uˇ¿0U%ˇ0
++0U§'TÇ¢äÄ{=≈ÜÕ?pŸ¬ÉôQx0U#0ÄÚ∞«T=#CÖ‹ s–rÄ=∏®0	*ÜHÜ˜ ÇÅ  ˚$OA¿¿ºò≤2 ç ôH5OƒFV~ß>?∂•#˘*H>‡QùE@x¡ªÉNìP…õ'ñhﬂMŒÚˆ“y´ÔÍ¡⁄?ıòYÊpÕâÙÓGã™ÀÏˇå~·FÿëÊú∏‰4Fˇa“x¯}89„RÌ_fËs¿ r;‰®´éÜ*£7!˘;ﬂ{\TÿL«j*KœCt`Äs£…—wØá©˝µ±Ñjnøà*Œö°ö´¢ûÇH7≈cQó€R|og…iB’œı˚≠^ãê‚‡y<.Éjû•Ë%AèÖÌ‰¡†:ç˛ùRPÔáﬁ·dÕU˘! ﬂ∂)Ôü'n—∫4F´J"OÁbw›E#›a-¬1)èƒπ~y´¥W‘¡Ïœ·\{eI∞ÎM´§«'@N¶¥µèœ|√¥Cßv”^0cÓ®Æ5(td´Z5„[/:>N
+a÷0MCõˇN.∆!π>:, W0ujédK¢–	—◊†g&Amg¯pv∏%&V˘ë&'√KI0Ç~0Çf†ç ∆≈≈⁄∞ºÒNï•Íº0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174626Z21260409174626Z0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ âº‘π‚»°æaªﬁ<df~ßæúm”©0&<Ù‡k 9ﬂï4Ì©¢eH€7Ü2ÉéÃ
+J†¿Û4l†¿òÕ+ü•ÙÀ|Ÿ&ﬁ~…M¢Ôc[ëÊˆY®“˙N˘Ÿ8+ZÕ`ZòÅò®◊S∆„÷.H¨CW	ÈîÚG˘lEä`∑˜Æ/^¢5NÖ8Öiü4ù–MÿC=Õ4m¸cì¸”pªJËvËjNfI†Ì¸¯æÔö∑®w¨Ô∑8Ãπ‘*3ƒv÷@wÀ˛«]-@”ﬁã<¿÷@AôÀî?,} kR¸û P∑	GE·#U˙±OoTòïÙ}∫¯h·"z‹äëCã∂.C±b†æ $é.Ôø§—MË∏?1œ&=≈ PÍÚŸ$ dÌ’sû.px™ﬁV<˘‘Ä¢Ë≠Øˆ˚®£\Àh´D€0wÚƒ4tkUm∆á˚Ú2<ûqE˜ÏP˚˛÷1&ª–ƒMa‚B€Ø√+n_+Ê‚∞Ôç\DÕ¿s}è¢ÈΩmÇº%eÑ0iÌ £{0y0Uˇ0ˇ 0Uˇ0U%0
++0UÚ∞«T=#CÖ‹ s–rÄ=∏®0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç íÏ7\ﬁlÎd⁄Æ°	0rÆ‹rı;ºz=÷∆·/ˆÉ3}ËW@NLô™k‘ôŸã€k÷L¯ –Y3”°†8\#àD$˚á·ˆì'º°ÌL_g]ˇ5´1“Ï{‘@C7O¬Ñú∫d»∞¢~ö6¯·–Ç≥PC≤‡UΩÄî»YRNJtﬁ]«EXõ∑˙0™;‹Gº’.,π8c,yZ∑›U≠=BﬂàœÒh˛s ‘Z∑ﬁ$óë¿Ág˛‹¶
+Û•F≥QœçØ_„»∏@∆Ω„˘÷Kq–d]Âd¬K¿^w—=«[ûœ{˝îîÁKQ⁄˚dÙ´5îÒˆæ~+›≤ö=P›P√ñdém´sü(;w–óÌoEO±3._FÎÉ∂©aº◊ÇÆ¯Äo¬„i0Êm|:Dí+ò-Ø‹4¡æ•*HÁá»ﬁ8µ3 „ÑPpÒ≤KﬁçOˆë‹_Ö˙ÒÊ—◊ ßÓ¥üˆ!x)Å„pXwÜ§:KóÉFË⁄¬jv…©À!Eæe±†Ü.ÄºYKMõCm¥◊Ñ‡¸’»aêCéjù√Ò!<Ñ]˛;÷ÿ#9E_q˙2˝†ÄïDµO Â√t˝‚NárÜÙQáΩ‘µ+5lí§;kjù∫˝¿;úv¬’9I⁄„î>Pj◊L‚âaùÔÎœ≈√@npz80ÇÊ0ÇŒ†P;lâå$3,è˜Oé˚}ÇÏ0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174625Z21260409174625Z0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ˆíÈ“∫≠û·¨u®Vÿ™±≥jí_ñyıí∑-$¯ø¿Ø`æ¡öÕyö‹lö˛6ö¡ò§?‰,ù∫••Ps≥
+¬˘ÛƒI/xΩ“ÏºÁ?Ùõ—Ú†a¢,â% Q˘%ú“∆/ÙâƒA˛&”m5ÕÏª5`@®ÖQæˆÓêòÒ*ÿùzkjŸ.ŸcÛÂ\)≈Ü"¡ähÕÎ8û©Pñ[#C˚8ˇB|;:°Q/%…H‹1ˇPrÓ|°wÕoÅaÛ?ønË“±¶6‰k2˚˛w®^õ\››1êLéeˇÅÀAŒ(1S CŒHn}÷d≥)‰¥.:∑TZrVWÛ®j}ÔÊa›e»H	Iô2t
+¢Ã›ì S¨#ΩÇÖ ±ÔæÌ°w Ó:F3¢ûÏØÈ1f¥fo≤âì†~ï!ŒA¯^éÈÕπ¿’3]x––'1œP0rs⁄j¬¿ìœ≠‹dáˆ˚Nàvı>Ôˇí,ôw.ˆ‹ò∂ù	:˝Ù	«è_ZÈ~H	+µäÉÚ[<,Øë¢ùA∑Rh—ø∞¿⁄O`ΩÓ)™Ìáçq\(åçà£%cEÿ¸{aèlFT;\…∞ÇØÉ»±#?ü[Ó¢◊Tµ*SÆªÖ€¶˙óûÏÑârÛz@…∂ÖXG[Ò$a9¢Lﬁÿ∆®"Úûø[L,À £f0d0Uˇ0ˇ0Uˇ0UX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç X¯ÅëòÚla˛»Ü÷[Ñ¶÷æ∏¶]]IÀ∏°)Õ-ù∏X˘Ñâ=<¯o’j¥*¢UígÅô^µT˚öFÄ„Q S¿¡àWﬁÔÇU~„Ù}Î&¸Éˇ!®¡¨ﬁ€ì´Õ–0v:ìùŒ™g9.Ätﬂm~v/ÈÍPAã8=lÂ‡>Ó/€dT6^æbE∂—!¥Ä<åÎ⁄ú÷J©’Te[k—X~¿IáÎÎK_í;î◊öÜˆ°YŒG8¨√∞td—¿R;°±{(k·ió¯(;'ˇÆ§û˜eÀ†ÙÍπΩîŒD‚ò±
+HhÓU©!•`è˛ ÷}—{Ü úÛ®x–∆⁄@.»Å\b®*¡˚VÁyéØÏÂ€”p˛FÃc®dÒ<ÈØ•dº^øÖ-∞Œ„π”§◊RªpãÜù˚.ø
+ˆ“U+#B+C\Ï°Ça?œqÌ∞˜óÈ‰À¬<¸¨w∑∂‹ ¡LÈâ≤≤/√~ídúµÑﬁÃñ˝â∞KµC}“È≠Ü˝Ÿ-üΩ Ó¿¥GV#|HëNgâ {b¡…^UÒˆ∆Q#WoÔáæ Fyæî±» (ùïäà&UfRÔŸK∫®ZÈ¬,≠ü√\BÛ°ı'dyqå
+Zû˝π˘Eyp·jµ7ñéX˝EøT%åÉ=Ÿ&3#–Xw¶∏1Çh0Çd0Åì0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	`ÜHe †Ç%0	*ÜHÜ˜	1*ÜHÜ˜	0/	*ÜHÜ˜	1" Ä”]øcÜ¿ ™4B§ÿLàﬂuzä∂j„∂øåäñ0Å’*ÜHÜ˜	/1Å≈0Å¬0Åø0Åº ΩOπ≤êLÅ6gànÔA·m˛Ÿ"ùø[íJ–¢ƒ`F"z0Åó0§}0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ ÇÄ`I©Øz-bÁ€˝Q/œîƒ∞sùêÒ¿0∫¬≥‡*ÏÔI⁄(√=Æ$÷Kq™æîvdüë~‹4Eó¥N¯êIŸoŒA;‡2@p√4,6".9)Á<O,Hœ-lq)≤•SbOdZìÁ˚0°¡%Pº¥1ˆb]f≤Qv±v{lHP6+#˝1 è∑àËï˘¬	^Êö¥äLqK/kg\h˙™«S+o˘∂X«T£â≈òjpÓ÷û≈⁄y‹◊ÇÅXZú^ñöLÄb'«"å˜b⁄œz„ï7`q§@ÊyÀu$Â´•g·êÉÆ˜G˘Ùæ
+¶è÷œ);’˚îe4¨	…XKˇ	/_¥ÙîÑAp°Éåë3º<&_<
+Ñ¨]˚‘é≤,Â·H JF›øñ2Q€™é^l›ŸpNË¢@u):/˛úÎ ∑ˇ8.∞m*W˝«MîPÍU–§Ωmç"|±xø‡Ò3Âg¿j‚˝N˜@"oI7»mÂ‚n®ËSerVals°hocspValsÅY◊0Ç”
+ †ÇÃ0Ç»	+0Çπ0Çµ0ÅÈ¢-“Ä3óç∂û¸∏5A“§:÷20261215171332Z0Åò0Åï0I0	+ ﬂÇ7S^Sÿ3±‡=$5ÒuÊ·
+9=G‹óèØà{MsÕÂÓ§•*•¸ÈpåÚÄ1ÓDdsÄ 20261215171332Z†20261222171331Z°"0 0	+020161217171332Z°#0!0	+0øñõké}Ì¯5´ﬂ·V0	*ÜHÜ˜ ÇÅ Qbîf·Ñy|˛7∫◊ú´z>ltËcÎÓc‡P_Õî˘ﬁëvÂCJ´¨ÜÆF»Ëõ√Ï˛˚cD∫˙ıôΩˆ¸±∂™ú‹ß≈9œÚq´†Q‹/)f÷œfcPÏWs?À¨MÔåœd≈d3ˆ
+ñåv4£TÀ∞ƒ'ccãÿ6Ïˇ"´p‚6Ó=¬À!_ÉÓä∂√"Pb\zKï†Œ°F ∂&ù◊◊*&_ìÓ¶“}÷‰Ωû£yT=AcX˛†/·µÿÚ≠ıkÏ*ç–?(ZÃ4äÒà¿Ωôéjt,ºã ò"∫ÇÇ=Ã-˝}ﬂÍﬂ©MÇeîì]I”rå$ëxªÖzhë’S&&…•=:J@v¡Fî©˝◊lΩ5⁄˘Ÿ.1 @z≥û¿ p⁄Dõ‹&ó{Mﬁw0¯,ÚKP∞¿àÿ(”cË0™∏˜‡WˆüÆ«>°⁄Í√∞Á^° M ∞]vOtc8ƒ;ŒÖ‘.)◊))b'Û`ËŸÊTé>`pÙÁáõ»èø˘yœª,†Ç10Ç-0Ç)0Ç†S!22y[<W3◊;]0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0261104111800Z271104111759Z0M10	UUS10U
+SSL Corp1+0)U"SSL.com C2PA ICA R1 OCSP Responder0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ ∫#è05p!"ﬁ-3•.h€ﬁXB´8;˛Õæ9÷åo¿ÆsXè•vÃqmÔL»/”†|lH)Aƒ§y«êæÖ∆ZztOÓ0[õ:í›ïCÊü¨›6çú ïàäÜ:Âœ£Jˆ8µíˆï[”rç`\F∞˘˘¥€,8’é  0QÂ¢ìã¯,êÒ{å’é`ÏHÏŒ£/≠¥àcgˇΩn*Ó´Dk–x•-y„˛£4 ‡îÚ/:jXf˚J◊›vù≤ﬁy‰™√à`6OqÂêÂZ/^•DïÒ§!fmSªÿv. ·‘a⁄™»¬∏ãL])[ÌVÉÈ;€≠}º!œX…‹<1pﬂqâä~æ>Ü^ﬁL›‹ÃÙÁÅ>Û»m˛ìrÆ‹Ú€Æ_√ q≤$Axﬂ?Q!¨Û≤<PÌ1ƒ≠(èÇf ø7#‹c÷|ËzÆgÌ∆π¯ã¨ÈîäXMπ)P—bXØ^ÜR ˚~åOC⁄Dípê~°øò„ £Åá0ÅÑ0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0	+0 0U%0
++	0U-“Ä3óç∂û¸∏5A“§:÷0UˇÄ0	*ÜHÜ˜ Ç √ú‹U‰qú/ﬁz˛Aõ‘9†e8§–J=‡≤¶#{v(iOíênaΩˆœËÅÏ
+ˆép˛‹Ÿ7∂g	ÆcÒ¸í∫A"ZDi…4’Æ)[ÿ3ó®bb'R˘;6ï"cf√e+‰rf;=A»sòßØ{òejæX˚æN “_˘ßæˆT8“÷˝F•'üê“–âjp^ºYìÄZM;Háº3°Ô@~ˆÛäµ[ﬁ~Æ$75â§!—VÔp§Ï€‘<@ºC«√%Bç˜˙?·;;Dﬁõ1Xá#‰Ë”K£àóKÿ¶©ø/´N‹˛Gs	n)M# ÈIlK0äOÌ„ﬁFGÎ |Î“âÇÜ˙‹ D†T†Û–+â∞ﬂZ∞8Y`Ú@JÕ_œ¨’†¨Ms√¶Ïø°a#ﬂ9ækﬂTÓ…ÑÏAvôa÷®ù“['©PäÈ_Ò¡ï1≈˙|bˇÏÓ—Z	]ò÷+Qôßmô{~&”}?üÈ’∑©‡ iß‡*»$bï0j/dê—Ò4£©u
+Ò*Óî|v$˚npÃ€…È§ñ>Qßá?}„îe`K}∑Ïß÷Ωòö¥™¸GËx«éTı≤À˝9ìª4%À‘≈∂OÆ•)äHaâ∑PàˆxQ‘®5Œ1v¿•∞ìüÙ≠?≠R¯Ÿ\ó∏ÌLª&cpadY&v                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ˆY Cæ°?\Ï˛ım ~/µ_~~a_ç’‹ÇΩxlÌ€¡W[\ƒbêy2‡z∂[2ﬁ8L™G¥ùRVü”Yãv7mÁõu4˙a⁄»ﬂ=ˇ€é™e?&Ãd≠“l^ÿoàGgŒÈhƒÙV¯4Ø8ÎIÇ¨Ù≤¥ç∫ÿ9ˇfED'›+£Æ©-fx–¥„ßÉJ’GKã[¬‘¢-âG¡TÒwòUùe⁄À‹˘öíGÓ‡YoØG$d€˙c°ÄwQÅi@X√¢ØrGˇ5÷qßíÿ§É9à¯Õ≠öG§æÜY(x2Ã´úÕãQ'uÇªê•-n'¶p]◊;£Òüb’•$4A˜
+endstream
+endobj
+38 0 obj
+<< /AFRelationship /C2PA_Manifest /Desc (Content Credentials) /F (Content Credentials) /EF << /F 37 0 R >> /Subtype (application/c2pa) /Type /Filespec /UF (Content Credentials) >>
+endobj
+xref
+3 1
+0000034555 00001 n 
+37 2
+0000034690 00000 n 
+0000059081 00000 n 
+trailer
+<< /Size 39 /Root 3 1 R /Prev 33736 >>
+startxref
+59277
+%%EOF
